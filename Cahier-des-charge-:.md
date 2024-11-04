@@ -84,7 +84,8 @@ Un MVP sera donc présenté au client dans la première semaine.
 
 ### 8. MVP
 
-Le MVP consiste en une version initiale permettant de centraliser les dossiers d'enquêtes et de gérer de manière simple les suspects et les preuves, avec une interface intuitive pour une consultation rapide.
+Le MVP consiste en une version initiale permettant de centraliser les dossiers d'enquêtes et de gérer de manière simple les suspects et les preuves, avec ou sans interface. 
+Cette Mvp à été validé par le client.
 
 ---
 
