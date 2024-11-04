@@ -101,3 +101,9 @@ Ce modèle permet au client de gérer les coûts de manière progressive et d'é
 ---
 
 *Note : mis en page et correction orthographique par ChatGPT.*
+
+
+
+Conversation Entre le client et le Prestataire : 
+
+https://chatgpt.com/share/67294589-fa58-8007-9f55-1b81fe9d44f9
