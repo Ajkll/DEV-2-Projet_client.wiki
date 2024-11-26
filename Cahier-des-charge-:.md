@@ -51,8 +51,18 @@ Les supérieurs hiérarchiques, comme les chefs de section ou les directeurs, se
 Enfin, des experts externes, tels que les légistes ou les analystes, auront un accès restreint. Un légiste pourra uniquement consulter des rapports d’autopsie sans voir l’intégralité des informations du dossier, garantissant une compartimentation stricte des données en fonction des besoins de chaque utilisateur et de la sécurité des informations sensibles.
 
 ---
+### 5. Demandes Fonctionnelle 
+Notre client souhaite les implémentation suivantes :
 
-### 5. Contraintes
+Centralisation des données : Regrouper tous les éléments d’une enquête (suspects, témoins, preuves, rapports) dans un système unique, organisé par catégories et accessible en moins de 2 secondes.
+
+Gestion des affaires : Permettre l’ajout, la modification et la consultation des suspects, des preuves et des liens entre affaires similaires, avec traçabilité complète des actions.
+
+Recherche rapide : Inclure des filtres pour retrouver efficacement des informations spécifiques ou faire des recoupements complexes.
+
+Rapports automatisés : Générer des rapports d’enquête automatiquement pour les briefings et les archives, actualisés en temps réel.
+
+### 6. Contraintes
 
 - **Sécurité** : Les accès restreints seront conformes aux demandes du client :
    - Enquêteurs : Accès total.
@@ -70,7 +80,7 @@ M. Scott souhaite que l'application soit codée en Python, avec une architecture
 
 ---
 
-### 6. Informations manipulées
+### 7. Informations manipulées
 
 Les informations manipulées dans ce logiciel concernent l’intégralité des données liées aux enquêtes criminelles en cours ou passées. Elles incluent, mais ne se limitent pas à :
 
@@ -80,7 +90,7 @@ Les informations manipulées dans ce logiciel concernent l’intégralité des d
 
 ---
 
-### 7. Planning
+### 8. Planning
 
 La démarche agile a été privilégiée par le client, permettant une flexibilité et des ajustements rapides en fonction des retours.  
 Une première version totalement fonctionnelle est attendue dans un délai de 3 à 4 mois.  
@@ -89,14 +99,14 @@ Un MVP sera donc présenté au client dans la première semaine.
 
 ---
 
-### 8. MVP
+### 9. MVP
 
 Le MVP consiste en une version initiale permettant de centraliser les dossiers d'enquêtes et de gérer de manière simple les suspects et les preuves, avec ou sans interface. 
 Cette Mvp à été validé par le client.
 
 ---
 
-### 9. Budget
+### 10. Budget
 
 Le budget proposé est établi en fonction des demandes spécifiques de M. Scott. Les honoraires sont basés sur un modèle de rémunération par fonctionnalité ajoutée. Voici le détail :
 
