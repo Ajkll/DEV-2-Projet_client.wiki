@@ -62,6 +62,8 @@ Recherche rapide : Inclure des filtres pour retrouver efficacement des informati
 
 Rapports automatisés : Générer des rapports d’enquête automatiquement pour les briefings et les archives, actualisés en temps réel.
 
+---
+
 ### 6. Contraintes
 
 - **Sécurité** : Les accès restreints seront conformes aux demandes du client :
